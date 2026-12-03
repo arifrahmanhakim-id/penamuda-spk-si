@@ -1,0 +1,13 @@
+penilai,solusi,perlindungan,kinerja,kelola,biaya
+Kepala TI,S1,SB,C,BK,AB
+Kepala TI,S2,BK,BK,BK,C
+Kepala TI,S3,C,SB,SB,SB
+Kepala TI,S4,SB,AB,C,B
+Admin jaringan,S1,BK,C,C,AB
+Admin jaringan,S2,BK,BK,SB,C
+Admin jaringan,S3,AB,SB,BK,SB
+Admin jaringan,S4,SB,C,AB,AB
+Auditor,S1,SB,BK,BK,C
+Auditor,S2,C,BK,BK,BK
+Auditor,S3,C,BK,SB,BK
+Auditor,S4,SB,AB,C,AB

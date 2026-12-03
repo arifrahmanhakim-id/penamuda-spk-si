@@ -1,0 +1,13 @@
+id,ipk,hadir,kerja,berisiko
+1,rendah,rendah,ya,ya
+2,rendah,rendah,tidak,ya
+3,rendah,tinggi,ya,ya
+4,rendah,tinggi,tidak,ya
+5,sedang,rendah,ya,ya
+6,sedang,rendah,tidak,ya
+7,sedang,tinggi,ya,tidak
+8,sedang,tinggi,tidak,tidak
+9,tinggi,rendah,ya,tidak
+10,tinggi,rendah,tidak,tidak
+11,tinggi,tinggi,ya,tidak
+12,tinggi,tinggi,tidak,tidak

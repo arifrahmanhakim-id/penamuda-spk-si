@@ -1,0 +1,7 @@
+kode,kriteria,jenis,satuan,bobot
+C1,Biaya lisensi dan implementasi,cost,juta Rp,0.20
+C2,Kelengkapan fitur,benefit,skala 1-5,0.20
+C3,Kemudahan penggunaan,benefit,skala 1-5,0.15
+C4,Keamanan data,benefit,skala 1-5,0.20
+C5,Waktu implementasi,cost,bulan,0.10
+C6,Dukungan purna jual,benefit,skala 1-5,0.15
