@@ -7,6 +7,7 @@ import pandas as pd
 from matplotlib.colors import LinearSegmentedColormap
 from metode import peringkat
 
+plt.style.use("data/gaya.mplstyle")
 plt.rcParams.update({"font.size": 7})
 alt = pd.read_csv("data/dataset_bersama.csv",
                   index_col="kode")
@@ -32,6 +33,7 @@ for i in range(n):
                 ha="center", va="center",
                 fontsize=5.5,
                 color="white" if v > 0.6 else "black")
+ax.grid(False)
 fig.tight_layout()
 fig.savefig("gambar/g12-01-korelasi.png")
 print("gambar/g12-01-korelasi.png")

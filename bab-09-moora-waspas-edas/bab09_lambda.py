@@ -8,6 +8,7 @@ import pandas as pd
 from matplotlib.ticker import FuncFormatter
 from tigametode import waspas
 
+plt.style.use("data/gaya.mplstyle")
 plt.rcParams.update({"font.size": 7.5})
 df = pd.read_csv("data/proyekapp.csv",
                  index_col="kode")
@@ -34,7 +35,7 @@ fig, ax = plt.subplots(figsize=(3.27, 2.1), dpi=200)
 for i, kode in enumerate(df.index):
     sorot = kode in ("M4", "M5")
     c = "#7B1E2B" if kode == "M5" else (
-        "#2F2F33" if kode == "M4" else "#B4B4BA")
+        "#2F2F33" if kode == "M4" else "#85858C")
     ax.plot(grid, Q[:, i], color=c,
             lw=1.4 if sorot else 0.9)
     if kode != "M2":                # M1 = M2 di 1

@@ -6,6 +6,7 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import FuncFormatter
 from fuzzy import fahp
 
+plt.style.use("data/gaya.mplstyle")
 plt.rcParams.update({"font.size": 7.5})
 krit = ["perlindungan", "kinerja", "kelola", "biaya"]
 w, _ = fahp(4, {(0, 1): 3, (0, 2): 4, (0, 3): 2,

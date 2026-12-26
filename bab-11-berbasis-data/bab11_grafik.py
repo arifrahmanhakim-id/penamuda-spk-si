@@ -11,6 +11,7 @@ from sklearn.metrics import (precision_score,
 from sklearn.model_selection import train_test_split
 from sklearn.naive_bayes import GaussianNB
 
+plt.style.use("data/gaya.mplstyle")
 plt.rcParams.update({"font.size": 7.5})
 df = pd.read_csv("data/mahasiswa.csv",
                  index_col="nim")

@@ -6,6 +6,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
+plt.style.use("data/gaya.mplstyle")
 plt.rcParams.update({"font.size": 7.5})
 alt = pd.read_csv("data/dataset_bersama.csv",
                   index_col="kode")
@@ -33,7 +34,7 @@ r2 = pd.Series(topsis(np.vstack([X, a7]))[:6]).rank(
 fig, ax = plt.subplots(figsize=(3.27, 1.9), dpi=200)
 for i, kode in enumerate(alt.index):
     naik = r1[i] != r2[i]
-    c = "#7B1E2B" if naik else "#9A9AA0"
+    c = "#7B1E2B" if naik else "#6E6E76"
     ax.plot([0, 1], [r1[i], r2[i]], "-o", color=c,
             lw=1.4 if naik else 1, ms=3)
     ax.text(-0.05, r1[i], kode, ha="right",

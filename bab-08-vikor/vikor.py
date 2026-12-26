@@ -22,9 +22,9 @@ def kompromi(S, R, Q):
     dq = 1 / (len(Q) - 1)
     c1 = Q[urut[1]] - Q[urut[0]] >= dq
     c2 = urut[0] in (S.argmin(), R.argmin())
-    if c1 and c2:
-        return c1, c2, [urut[0]]
-    if not c2:
+    if not c1:     # C1 gagal: semua selisih < DQ
+        return c1, c2, [i for i in urut
+                        if Q[i] - Q[urut[0]] < dq]
+    if not c2:     # hanya C2 yang gagal
         return c1, c2, list(urut[:2])
-    return c1, c2, [i for i in urut
-                    if Q[i] - Q[urut[0]] < dq]
+    return c1, c2, [urut[0]]

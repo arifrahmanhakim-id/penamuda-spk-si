@@ -1,0 +1,17 @@
+# Gaya grafik buku (dipakai skrip *_grafik.py)
+font.family: sans-serif
+font.sans-serif: Avenir Next, Helvetica Neue, Arial, DejaVu Sans
+axes.facecolor: FBF3F4
+axes.edgecolor: D9BFC4
+axes.labelcolor: 4A4A50
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: True
+axes.axisbelow: True
+grid.color: FFFFFF
+grid.linewidth: 1.0
+xtick.color: 4A4A50
+ytick.color: 4A4A50
+xtick.major.size: 0
+ytick.major.size: 0
+legend.frameon: False

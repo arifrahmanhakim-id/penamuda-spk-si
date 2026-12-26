@@ -7,6 +7,7 @@ import numpy as np
 import pandas as pd
 from tigametode import edas, moora, waspas
 
+plt.style.use("data/gaya.mplstyle")
 plt.rcParams.update({"font.size": 7.5})
 df = pd.read_csv("data/belanja.csv", index_col="kode")
 X = df.to_numpy(dtype=float)
@@ -22,7 +23,7 @@ fig, ax = plt.subplots(figsize=(3.27, 1.9), dpi=200)
 x = np.arange(3)
 for kode, baris in P.iterrows():
     beda = baris.nunique() > 1
-    c = "#7B1E2B" if beda else "#9A9AA0"
+    c = "#7B1E2B" if beda else "#6E6E76"
     ax.plot(x, baris, "-o", color=c, ms=3,
             lw=1.3 if beda else .9)
     ax.text(2.1, baris.iloc[-1], kode, va="center",

@@ -8,6 +8,7 @@ import pandas as pd
 from matplotlib.ticker import FuncFormatter
 from promethee import arus
 
+plt.style.use("data/gaya.mplstyle")
 plt.rcParams.update({"font.size": 7.5})
 df = pd.read_csv("data/proyek.csv", index_col="kode")
 X = df.drop(columns="proyek").to_numpy(dtype=float)

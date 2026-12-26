@@ -7,6 +7,7 @@ import numpy as np
 import pandas as pd
 from matplotlib.ticker import FuncFormatter
 
+plt.style.use("data/gaya.mplstyle")
 plt.rcParams.update({"font.size": 7.5,
                      "xtick.labelsize": 7,
                      "ytick.labelsize": 7})
